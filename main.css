@@ -51,9 +51,6 @@ body {
   margin-inline: auto;
 }
 
-/* ==========================================================================
-       2. ШАПКА ВИДЖЕТА (Готово)
-       ========================================================================== */
 .hub-header {
   margin-bottom: 24px;
 }
@@ -204,7 +201,6 @@ body {
   color: var(--success-text);
 }
 
-/* Мини-метрики */
 .card--metric {
   display: flex;
   flex-direction: column;
@@ -246,7 +242,6 @@ body {
   font-weight: 500;
 }
 
-/* Промо-карточка */
 .card--promo {
   background: var(--bg-promo);
   border-color: var(--border-promo);
@@ -315,7 +310,6 @@ body {
   background: var(--accent-hover);
 }
 
-/* Лента активности */
 .card--activity {
   display: flex;
   flex-direction: column;
@@ -500,7 +494,6 @@ body {
 }
 
 .metrics-group {
-
   display: grid;
   gap: var(--gap);
   grid-auto-flow: column;
@@ -523,25 +516,24 @@ article.card.card--promo {
   width: min-content;
 }
 
-
 @media (width > 960px) {
   .card--progress {
-  grid-area: progress;
-}
-.card--promo {
-  grid-area: promo;
-}
-.card--activity {
-  grid-area: activity;
-}
-.tasks-row {
-  grid-area: tasks;
-}
+    grid-area: progress;
+  }
+  .card--promo {
+    grid-area: promo;
+  }
+  .card--activity {
+    grid-area: activity;
+  }
+  .tasks-row {
+    grid-area: tasks;
+  }
   .progress-stats {
     width: max-content;
   }
   .metrics-group {
-      grid-area: metrics;
+    grid-area: metrics;
     grid-template-rows: 1fr 1fr;
     grid-template-columns: 1fr;
   }
@@ -557,7 +549,6 @@ article.card.card--promo {
   }
 }
 @media (width >= 600px) and (width <= 960px) {
-  
   .tasks-row {
     grid-auto-flow: unset;
     grid-template-columns: repeat(2, minmax(0, 1fr));
